@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-epilatow-repo-shared = { git = "https://github.com/epilatow/repo-shared", rev = "78ba83e6cd866dd85d9a60da5bad00dbb7d14c16" }
+epilatow-repo-shared = { git = "https://github.com/epilatow/repo-shared", rev = "27edf21382042f3fa7a5b122864f4d4270499644" }
 
 [tool.mypy]
 # First-party shared packages live under src/ (e.g. `common`). The
